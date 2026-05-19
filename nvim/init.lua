@@ -1,0 +1,3 @@
+require("dumbowumbo")
+print("hello")
+
